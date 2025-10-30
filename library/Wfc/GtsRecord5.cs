@@ -203,8 +203,6 @@ namespace PkmnFoundations.Wfc
         {
             if (!base.Validate()) return false;
 
-            if (!TrainerNameEncoded.IsValid) return false;
-
             return true;
         }
 
