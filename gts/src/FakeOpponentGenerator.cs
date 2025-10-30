@@ -58,7 +58,7 @@ namespace PkmnFoundations.GTS
 
                 case 0:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        129, 0, // Magikarp
+                        129, // Magikarp
                         3133, // Cheri
                         new ushort[] {
                             150, // Splash
@@ -74,7 +74,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        223, 0, // Remoraid
+                        223, // Remoraid
                         3134, // Chesto
                         new ushort[] {
                             60, // Psybeam
@@ -90,7 +90,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        349, 0, // Feebas
+                        349, // Feebas
                         3134, // Chesto
                         new ushort[] {
                             150, // Splash
@@ -130,7 +130,7 @@ namespace PkmnFoundations.GTS
 
                 case 1:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        376, 0, // Metagross
+                        376, // Metagross
                         268, // Expert belt
                         new ushort[] {
                             89, // EQ
@@ -146,7 +146,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        282, 0, // Gardevoir
+                        282, // Gardevoir
                         297, // Choice specs
                         new ushort[] {
                             94, // Psychic
@@ -162,7 +162,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        134, 0, // Vaporeon
+                        134, // Vaporeon
                         234, // Leftovers
                         new ushort[] {
                             57, // Surf
@@ -202,7 +202,7 @@ namespace PkmnFoundations.GTS
 
                 case 2:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        392, 0, // Infernape
+                        392, // Infernape
                         275, // Focus sash
                         new ushort[] {
                             252, // Fake out
@@ -218,7 +218,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        235, 0, // Smeargle
+                        235, // Smeargle
                         210, // Custap
                         new ushort[] {
                             147, // Spore
@@ -234,7 +234,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        365, 0, // Walrein
+                        365, // Walrein
                         217, // Quick claw
                         new ushort[] {
                             156, // Rest
@@ -274,7 +274,7 @@ namespace PkmnFoundations.GTS
 
                 case 3:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        248, 0, // Tyranitar
+                        248, // Tyranitar
                         189, // Chople
                         new ushort[] {
                             446, // Stealth rock
@@ -290,7 +290,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        212, 0, // Scizor
+                        212, // Scizor
                         270, // Life orb
                         new ushort[] {
                             418, // Bullet punch
@@ -306,7 +306,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        485, 0, // Heatran
+                        485, // Heatran
                         234, // Leftovers
                         new ushort[] {
                             436, // Lava plume
@@ -347,7 +347,7 @@ namespace PkmnFoundations.GTS
 
                 case 4:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        460, 0, // Abomasnow
+                        460, // Abomasnow
                         287, // Scarf
                         new ushort[] {
                             59, // Blizzard
@@ -365,7 +365,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        471, 0, // Glaceon
+                        471, // Glaceon
                         246, // Nevermeltice
                         new ushort[] {
                             59, // Blizzard
@@ -381,7 +381,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        461, 0, // Weavile
+                        461, // Weavile
                         275, // Focus sash
                         new ushort[] {
                             14, // Swords dance
@@ -421,7 +421,7 @@ namespace PkmnFoundations.GTS
 
                 case 5:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        437, 0, // Bronzong
+                        437, // Bronzong
                         234, // Leftovers
                         new ushort[] {
                             433, // Trick room
@@ -437,7 +437,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        464, 0, // Rhyperior
+                        464, // Rhyperior
                         270, // Life orb
                         new ushort[] {
                             89, // EQ
@@ -453,7 +453,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        462, 0, // Magnezone
+                        462, // Magnezone
                         268, // Expert belt
                         new ushort[] {
                             237, // Hidden power
@@ -493,7 +493,7 @@ namespace PkmnFoundations.GTS
 
                 case 6:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        65, 0, // Alakazam
+                        65, // Alakazam
                         275, // Focus sash
                         new ushort[] {
                             269, // Taunt
@@ -509,7 +509,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        445, 0, // Garchomp
+                        445, // Garchomp
                         270, // Life orb
                         new ushort[] {
                             14, // Swords dance
@@ -525,7 +525,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        242, 0, // Blissey
+                        242, // Blissey
                         234, // Leftovers
                         new ushort[] {
                             135, // Softboiled
@@ -565,7 +565,7 @@ namespace PkmnFoundations.GTS
 
                 case 7:
                     record.Party[0] = factory.CreatePokemon(pokedex,
-                        9, 0, // Blastoise
+                        9, // Blastoise
                         234, // Leftovers
                         new ushort[] {
                             57, // Surf
@@ -581,7 +581,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[1] = factory.CreatePokemon(pokedex,
-                        389, 0, // Torterra
+                        389, // Torterra
                         287, // Choice scarf
                         new ushort[] {
                             452, // Wood hammer
@@ -597,7 +597,7 @@ namespace PkmnFoundations.GTS
                     );
 
                     record.Party[2] = factory.CreatePokemon(pokedex,
-                        324, 0, // Torkoal
+                        324, // Torkoal
                         217, // Quick claw
                         new ushort[] {
                             133, // Amnesia
@@ -644,8 +644,7 @@ namespace PkmnFoundations.GTS
     {
         public abstract BattleTowerRecordBase CreateRecord(Pokedex.Pokedex pokedex);
 
-        public abstract BattleTowerPokemonBase CreatePokemon(Pokedex.Pokedex pokedex, 
-            ushort species, byte form, ushort held_item, ushort[] moveset,
+        public abstract BattleTowerPokemonBase CreatePokemon(Pokedex.Pokedex pokedex, ushort species, ushort held_item, ushort[] moveset,
             uint ot, uint personality, uint ivs, byte[] evs, byte pp_ups,
             Languages language, byte ability, byte happiness, string nickname);
 
@@ -669,13 +668,13 @@ namespace PkmnFoundations.GTS
         }
 
         public override BattleTowerPokemonBase CreatePokemon(Pokedex.Pokedex pokedex, 
-            ushort species, byte form, ushort held_item, ushort[] moveset, uint ot, 
+            ushort species, ushort held_item, ushort[] moveset, uint ot, 
             uint personality, uint ivs, byte[] evs, byte pp_ups, 
             Languages language, byte ability, byte happiness, 
             string nickname)
         {
             return new BattleTowerPokemon4(pokedex,
-                        species, form,
+                        species,
                         held_item,
                         moveset,
                         ot, personality,
@@ -725,13 +724,13 @@ namespace PkmnFoundations.GTS
         }
 
         public override BattleTowerPokemonBase CreatePokemon(Pokedex.Pokedex pokedex,
-            ushort species, byte form, ushort held_item, ushort[] moveset, uint ot,
+            ushort species, ushort held_item, ushort[] moveset, uint ot,
             uint personality, uint ivs, byte[] evs, byte pp_ups,
             Languages language, byte ability, byte happiness,
             string nickname)
         {
             return new BattleSubwayPokemon5(pokedex,
-                        species, form,
+                        species,
                         held_item,
                         moveset,
                         ot, personality,

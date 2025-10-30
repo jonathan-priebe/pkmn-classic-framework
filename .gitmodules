@@ -1,4 +1,4 @@
 [submodule "GamestatsBase"]
 	path = GamestatsBase
-	url = git@github.com:mm201/GamestatsBase.git
+	url = git@github.com:jonathan-priebe/GamestatsBase.git
 	branch = master
